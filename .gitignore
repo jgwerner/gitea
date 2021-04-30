@@ -11,7 +11,6 @@ _test
 .idea
 
 # MS VSCode
-.vscode
 __debug_bin
 
 # Architecture specific extensions/prefixes
@@ -96,3 +95,4 @@ prime/
 
 # Make evidence files
 /.make_evidence
+config.bat
