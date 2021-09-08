@@ -11,7 +11,6 @@ _test
 .idea
 
 # MS VSCode
-.vscode
 __debug_bin
 
 # Architecture specific extensions/prefixes
@@ -109,3 +108,4 @@ prime/
 
 # Manpage
 /man
+config.bat
